@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [CoreCode 推荐：Claude Code 按量付费中转，适合不想承担固定月费的人吗？](src/content/blog/corecode-review.md)
+
 - [外婆云推荐：9.9元月付与不限时流量包，哪种更适合你？](src/content/blog/waipoyun-review.md)
 
 - [Accio Work 值得试吗？给电商卖家和小团队的 AI 工作助手推荐](src/content/blog/accio-work-review.md)
