@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [NotebookLM 使用实践：把三份资料整理成可追溯的研究笔记](src/content/blog/notebooklm-source-comparison.md)
+
 - [CoreCode 推荐：Claude Code 按量付费中转，适合不想承担固定月费的人吗？](src/content/blog/corecode-review.md)
 
 - [外婆云推荐：9.9元月付与不限时流量包，哪种更适合你？](src/content/blog/waipoyun-review.md)
