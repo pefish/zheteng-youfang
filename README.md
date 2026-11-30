@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Whisper 使用实践：在本地把中文录音转成 SRT 字幕](src/content/blog/whisper-local-chinese-subtitles.md)
+
 - [NotebookLM 使用实践：把三份资料整理成可追溯的研究笔记](src/content/blog/notebooklm-source-comparison.md)
 
 - [CoreCode 推荐：Claude Code 按量付费中转，适合不想承担固定月费的人吗？](src/content/blog/corecode-review.md)
