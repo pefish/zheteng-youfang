@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [OCRmyPDF 使用实践：在 Mac 上把中文扫描件变成可搜索的 PDF](src/content/blog/ocrmypdf-searchable-chinese-scans.md)
+
 - [Whisper 使用实践：在本地把中文录音转成 SRT 字幕](src/content/blog/whisper-local-chinese-subtitles.md)
 
 - [NotebookLM 使用实践：把三份资料整理成可追溯的研究笔记](src/content/blog/notebooklm-source-comparison.md)
