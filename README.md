@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Ollama 使用实践：把中文会议记录整理成 JSON 待办清单](src/content/blog/ollama-meeting-notes-json.md)
+
 - [OCRmyPDF 使用实践：在 Mac 上把中文扫描件变成可搜索的 PDF](src/content/blog/ocrmypdf-searchable-chinese-scans.md)
 
 - [Whisper 使用实践：在本地把中文录音转成 SRT 字幕](src/content/blog/whisper-local-chinese-subtitles.md)
