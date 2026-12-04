@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Hugging Face Transformers 零基础实践：给三条中文反馈自动分类](src/content/blog/transformers-feedback-labels.md)
+
 - [Sentence Transformers 使用实践：给中文 FAQ 加上语义搜索](src/content/blog/sentence-transformers-faq-search.md)
 
 - [Ollama 使用实践：把中文会议记录整理成 JSON 待办清单](src/content/blog/ollama-meeting-notes-json.md)
