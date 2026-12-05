@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Canva 零基础实践：给照片去背景，保存透明 PNG](src/content/blog/canva-transparent-png.md)
+
 - [Hugging Face Transformers 零基础实践：给三条中文反馈自动分类](src/content/blog/transformers-feedback-labels.md)
 
 - [Sentence Transformers 使用实践：给中文 FAQ 加上语义搜索](src/content/blog/sentence-transformers-faq-search.md)
