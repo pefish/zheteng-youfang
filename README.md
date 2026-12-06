@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [DeepL 零基础实践：把中文样品询问写成英文邮件](src/content/blog/deepl-supplier-email.md)
+
 - [Canva 零基础实践：给照片去背景，保存透明 PNG](src/content/blog/canva-transparent-png.md)
 
 - [Hugging Face Transformers 零基础实践：给三条中文反馈自动分类](src/content/blog/transformers-feedback-labels.md)
