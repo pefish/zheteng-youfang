@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Upscayl 零基础实践：在 Mac 上放大像素偏小的照片](src/content/blog/upscayl-enlarge-photo.md)
+
 - [DeepL 零基础实践：把中文样品询问写成英文邮件](src/content/blog/deepl-supplier-email.md)
 
 - [Canva 零基础实践：给照片去背景，保存透明 PNG](src/content/blog/canva-transparent-png.md)
