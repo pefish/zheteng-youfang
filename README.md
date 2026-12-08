@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Perplexity 零基础教程：从第一次提问到核对网页原文](src/content/blog/perplexity-check-sources.md)
+
 - [Upscayl 零基础实践：在 Mac 上放大像素偏小的照片](src/content/blog/upscayl-enlarge-photo.md)
 
 - [DeepL 零基础实践：把中文样品询问写成英文邮件](src/content/blog/deepl-supplier-email.md)
