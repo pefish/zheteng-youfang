@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [DiffusionBee 零基础教程：在 Mac 上用一句话生成插画并保存](src/content/blog/diffusionbee-first-image.md)
+
 - [Perplexity 零基础教程：从第一次提问到核对网页原文](src/content/blog/perplexity-check-sources.md)
 
 - [Upscayl 零基础实践：在 Mac 上放大像素偏小的照片](src/content/blog/upscayl-enlarge-photo.md)
