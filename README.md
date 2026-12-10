@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Teachable Machine 零基础教程：用摄像头训练 AI 区分水杯和书](src/content/blog/teachable-machine-mug-book.md)
+
 - [DiffusionBee 零基础教程：在 Mac 上用一句话生成插画并保存](src/content/blog/diffusionbee-first-image.md)
 
 - [Perplexity 零基础教程：从第一次提问到核对网页原文](src/content/blog/perplexity-check-sources.md)
