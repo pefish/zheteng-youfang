@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [LanguageTool 零基础教程：检查一条英文会面消息](src/content/blog/languagetool-english-message.md)
+
 - [Teachable Machine 零基础教程：用摄像头训练 AI 区分水杯和书](src/content/blog/teachable-machine-mug-book.md)
 
 - [DiffusionBee 零基础教程：在 Mac 上用一句话生成插画并保存](src/content/blog/diffusionbee-first-image.md)
