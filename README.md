@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [rembg 零基础教程：在 Mac 上批量给照片去背景](src/content/blog/rembg-batch-transparent-png.md)
+
 - [LanguageTool 零基础教程：检查一条英文会面消息](src/content/blog/languagetool-english-message.md)
 
 - [Teachable Machine 零基础教程：用摄像头训练 AI 区分水杯和书](src/content/blog/teachable-machine-mug-book.md)
