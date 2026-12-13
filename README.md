@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Mermaid AI 零基础教程：把退货处理规则画成流程图](src/content/blog/mermaid-ai-return-flowchart.md)
+
 - [rembg 零基础教程：在 Mac 上批量给照片去背景](src/content/blog/rembg-batch-transparent-png.md)
 
 - [LanguageTool 零基础教程：检查一条英文会面消息](src/content/blog/languagetool-english-message.md)
