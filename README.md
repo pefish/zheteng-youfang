@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [AudioPen 零基础教程：把一段口述整理成工作交接便条](src/content/blog/audiopen-voice-to-work-note.md)
+
 - [Google 表格 Gemini 零基础教程：把三条客户留言整理成待办](src/content/blog/gemini-sheets-feedback-actions.md)
 
 - [Mermaid AI 零基础教程：把退货处理规则画成流程图](src/content/blog/mermaid-ai-return-flowchart.md)
