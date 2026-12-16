@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Piper 零基础教程：在 Mac 上把一句英文变成 WAV 音频](src/content/blog/piper-english-reminder-wav.md)
+
 - [AudioPen 零基础教程：把一段口述整理成工作交接便条](src/content/blog/audiopen-voice-to-work-note.md)
 
 - [Google 表格 Gemini 零基础教程：把三条客户留言整理成待办](src/content/blog/gemini-sheets-feedback-actions.md)
