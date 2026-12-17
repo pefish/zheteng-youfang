@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Excalidraw AI 零基础教程：画一张社区图书交换区布置草图](src/content/blog/excalidraw-ai-library-layout.md)
+
 - [Piper 零基础教程：在 Mac 上把一句英文变成 WAV 音频](src/content/blog/piper-english-reminder-wav.md)
 
 - [AudioPen 零基础教程：把一段口述整理成工作交接便条](src/content/blog/audiopen-voice-to-work-note.md)
