@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Lingua 零基础教程：在 Mac 上批量识别客户留言的语言](src/content/blog/lingua-message-language.md)
+
 - [Goblin Tools 零基础教程：把搬家打包拆成一张可勾选清单](src/content/blog/goblin-tools-packing-checklist.md)
 
 - [Excalidraw AI 零基础教程：画一张社区图书交换区布置草图](src/content/blog/excalidraw-ai-library-layout.md)
