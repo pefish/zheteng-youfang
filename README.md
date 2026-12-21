@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [scikit-learn 零基础教程：找出商品清单里疑似重复的标题](src/content/blog/scikit-learn-title-duplicates.md)
+
 - [结巴分词零基础教程：从中文商品评价提取关键词，找回对应原文](src/content/blog/jieba-review-keywords.md)
 
 - [Lingua 零基础教程：在 Mac 上批量识别客户留言的语言](src/content/blog/lingua-message-language.md)
