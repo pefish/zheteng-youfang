@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [VADER 零基础教程：给英文评价打分，找出被误判成好评的投诉](src/content/blog/vader-english-review-sentiment.md)
+
 - [scikit-learn 零基础教程：找出商品清单里疑似重复的标题](src/content/blog/scikit-learn-title-duplicates.md)
 
 - [结巴分词零基础教程：从中文商品评价提取关键词，找回对应原文](src/content/blog/jieba-review-keywords.md)
