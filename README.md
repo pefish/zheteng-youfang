@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [pyspellchecker 零基础教程：批量检查英文网店文案，避开错误建议](src/content/blog/pyspellchecker-store-labels.md)
+
 - [VADER 零基础教程：给英文评价打分，找出被误判成好评的投诉](src/content/blog/vader-english-review-sentiment.md)
 
 - [scikit-learn 零基础教程：找出商品清单里疑似重复的标题](src/content/blog/scikit-learn-title-duplicates.md)
