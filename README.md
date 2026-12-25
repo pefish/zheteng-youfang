@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [YAKE 零基础教程：从英文活动通知里挑出三个归档标签](src/content/blog/yake-english-notice-tags.md)
+
 - [dateparser 零基础教程：把中英俄留言里的「几天后」换成具体日期](src/content/blog/dateparser-relative-dates.md)
 
 - [pyspellchecker 零基础教程：批量检查英文网店文案，避开错误建议](src/content/blog/pyspellchecker-store-labels.md)
