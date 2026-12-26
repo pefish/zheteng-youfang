@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [scrubadub 零基础教程：把客服留言交给 AI 前，先在 Mac 上遮掉邮箱和电话](src/content/blog/scrubadub-ticket-redaction.md)
+
 - [YAKE 零基础教程：从英文活动通知里挑出三个归档标签](src/content/blog/yake-english-notice-tags.md)
 
 - [dateparser 零基础教程：把中英俄留言里的「几天后」换成具体日期](src/content/blog/dateparser-relative-dates.md)
