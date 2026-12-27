@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [spaCy 零基础教程：把一段中文口播稿拆成逐句编号的录音清单](src/content/blog/spacy-chinese-voiceover-lines.md)
+
 - [scrubadub 零基础教程：把客服留言交给 AI 前，先在 Mac 上遮掉邮箱和电话](src/content/blog/scrubadub-ticket-redaction.md)
 
 - [YAKE 零基础教程：从英文活动通知里挑出三个归档标签](src/content/blog/yake-english-notice-tags.md)
