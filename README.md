@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [MarkItDown 零基础教程：把库存 CSV 转成能直接贴给 AI 的表格](src/content/blog/markitdown-stock-csv.md)
+
 - [tiktoken 零基础教程：精简中文提示词，实测少用了多少 token](src/content/blog/tiktoken-compare-prompts.md)
 
 - [spaCy 零基础教程：把一段中文口播稿拆成逐句编号的录音清单](src/content/blog/spacy-chinese-voiceover-lines.md)
