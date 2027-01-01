@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [Google Magika 零基础教程：文件没了后缀，怎么判断它原来是什么格式？](src/content/blog/magika-file-type.md)
+
 - [MarkItDown 零基础教程：把库存 CSV 转成能直接贴给 AI 的表格](src/content/blog/markitdown-stock-csv.md)
 
 - [tiktoken 零基础教程：精简中文提示词，实测少用了多少 token](src/content/blog/tiktoken-compare-prompts.md)
