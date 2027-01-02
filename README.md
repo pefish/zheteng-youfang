@@ -11,6 +11,8 @@
 
 ## 文章目录
 
+- [RapidFuzz 零基础教程：会议室名称写错了，怎么从名单里找候选？](src/content/blog/rapidfuzz-room-matching.md)
+
 - [Google Magika 零基础教程：文件没了后缀，怎么判断它原来是什么格式？](src/content/blog/magika-file-type.md)
 
 - [MarkItDown 零基础教程：把库存 CSV 转成能直接贴给 AI 的表格](src/content/blog/markitdown-stock-csv.md)
